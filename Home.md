@@ -2,7 +2,7 @@
 
 Zigital is my first attempt at a combinational logic simulator and maybe one day a digital logic simulator or finite-state machine. At the very least, it can be used as a logic gate diagramming applet.
 
-Zigital will use React and plain old vanilla HTML5 canvas as a writing applet.
+Zigital will use React and plain old vanilla HTML5 canvas.
 
 ## Wireframe
 ![alt text](https://github.com/9ziggy9/Zigital/blob/main/Wireframe.png?raw=true)
