@@ -16,3 +16,5 @@ A logged in user will however be able to save configurations as a custom compone
 Users can share their custom components and this is accomplished easily through an association table.
 
 In addition, users may save their projects so that they may resume them later. This will be accomplished by noting canvas coordinates of given components and noting their class attributes in a json file. On resume a user will be returned to their most recent project. A user may delete these projects via their account settings.
+
+Users will be able to download an image rendering of their schematics. Worst case scenario, this application will do circuit diagrams and I will then expand the set of digital logic elements to those that I cannot implement within a week.
